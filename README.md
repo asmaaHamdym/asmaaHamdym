@@ -2,14 +2,9 @@
 
 <img src="https://s9.gifyu.com/images/SFG4S.gif" width="1200px" height="400px">
 
-## Salam from Egypt 🇪🇬👋  I'm Asma a Software Engineer and a Coding Instructor!
+## Salam from Egypt 🇪🇬👋  I'm Asma a Frontend developer 
 
 <img src="https://readme-jokes.vercel.app/api?hideBorder&theme=cobalt&qColor=%23944bcc&aColor=%23bbdb51" alt="Jokes Card" align="right"/>
-
-
-- 👨‍💻 I used to be a desktop developer but now I've transitioned to web development.
-- 👩‍🏫 I love both teaching and learning.
-- 📚 Mom of 3 kids and dog lover😅
 
 
 <div text-align="center">
