@@ -1,12 +1,18 @@
 # Hi, I'm Asmaa 👋
 
-**Frontend developer working with Vue.**
+**Frontend developer · Vue, TypeScript, React**
 
-I build frontends in Vue in my day-to-day work. In my own projects I also work across the stack with React, React Native and Django.
-
-I'm from Egypt, and I'm open to roles that support relocation.
+I build production features in Vue and TypeScript for a UK B2B SaaS platform used by more than 120 organisations. I'm based in Cairo and open to relocating anywhere in Europe.
 
 [LinkedIn](https://www.linkedin.com/in/asmaahamdy/) · [Email](mailto:asmahamdym@gmail.com)
+
+## What I do at work
+
+- Grew a shared Vue component library to about 20 reusable components, documented in Storybook and used by two apps.
+- Migrated that library from Vue 2 to Vue 3, raising test coverage first.
+- Build features from prototype to rollout, using feature flags and product analytics.
+- Write unit, component and end-to-end tests with Vitest, Vue Test Utils and Cypress.
+- Mentor junior engineers and review their pull requests.
 
 ## Selected projects
 
@@ -34,7 +40,7 @@ A full-stack app for creating, browsing and managing events, built from a Figma 
 ## Tools I use
 
 - **Languages:** TypeScript, JavaScript, Python, SQL
-- **Frontend and mobile:** Vue, Pinia, React, React Native, Expo, Tailwind CSS
+- **Frontend and mobile:** Vue 2 and 3, Pinia, Vuex, React, React Native, Expo, SCSS, Tailwind CSS
 - **Backend:** Django, Node.js, Express
 - **Databases:** PostgreSQL, MongoDB
-- **Testing and tooling:** Vitest, Django tests, Git, Figma, Postman
+- **Testing and tooling:** Vitest, Vue Test Utils, Cypress, Jest, Storybook, Vite, Git, Figma, Postman
